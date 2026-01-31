@@ -1,0 +1,28 @@
+# Build Artifacts
+build/
+bin/
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.out
+
+# Logs and Temporary Files
+*.log
+*.tmp
+build.txt
+build_*.txt
+
+# IDE/Editor Configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Generated Files
+Thumbs.db
+Desktop.ini
+.DS_Store
